@@ -54,7 +54,7 @@ body {
  gap: 1em; */
 }
 
-.item-2 {
+.item-1 {
     flex-grow: 1;
     flex-shrink: 0;
     flex-basis: 300px
